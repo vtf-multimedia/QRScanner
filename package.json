@@ -1,0 +1,11 @@
+﻿{
+  "name": "com.vtf.qrscanner",
+  "version": "1.0.0",
+  "displayName": "QRScanner",
+  "description": "A robust scanning module to scan qr code or barcode",
+  "unity": "2021.3",
+  "author": {
+    "name": "Nick Tan",
+    "email": "lizhang.tan@virtualtechfrontier.com"
+  }
+}
